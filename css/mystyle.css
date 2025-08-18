@@ -1,0 +1,48 @@
+.top-bar{background:#E45828; padding: 5px 0}
+.top-barb{background:#66299; padding: 5px 0}
+.contact-info{color:#FFFFFF; padding: 5px 0}
+.social-icon{margin-right:10px}
+
+.my_menu{margin-top:2px}
+.my_menu .navbar-default {background:none; border:none;}
+.my_menu .navbar-nav .active {background:#E45828; color:#FFFFFF}
+.my_menu .navbar-nav li a:hover {background:#E45828; color:#FFFFFF}
+.top25{margin-top:25px}
+.display{background:#E45828}
+.footer_display{background:#0C0004; color:#FFFFFF}
+.media-92812 {
+  position: relative;
+  margin-bottom: 40px; }
+  .media-92812 .text {
+    width: 80%;
+    margin-top: -100px;
+    position: relative;
+    padding: 50px;
+    display: block;
+    background: #fff; }
+    .media-92812 .text:after {
+      content: "";
+      position: absolute;
+      background: #3e64ff;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      bottom: -20px;
+      right: -20px;
+      -webkit-transition: .3s all ease;
+      -o-transition: .3s all ease;
+      transition: .3s all ease;
+      opacity: .1;
+      visibility: visible; }
+  .media-92812 .caption {
+    color: #b3b3b3; }
+  .media-92812 h3, .media-92812 h3 > a {
+    color: #000;
+    text-transform: uppercase; }
+  .media-92812:hover .text:after {
+    opacity: .1;
+    visibility: visible;
+    bottom: -20px;
+    right: -20px; }
+
+
